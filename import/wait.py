@@ -2,4 +2,4 @@ import time
 
 def wait(text, seconds):
     print(text)
-    print(f"[Until {seconds} seconds]")
+    print(f"[The waiting will be removed in {seconds} seconds]")
